@@ -101,7 +101,6 @@ WGET_HEADERS=(
   --header="Sec-Fetch-User: ?1"
   --header="Upgrade-Insecure-Requests: 1"
   --header="User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
-  --header="Cookie: ext_name=ojplmecpdpgccookcobabopnaifgidhf"
 )
 
 # ── Summary header ────────────────────────────────────────────────────────────
