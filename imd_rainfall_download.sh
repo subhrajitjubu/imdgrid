@@ -83,7 +83,6 @@ COMMON_HEADERS=(
   -H 'Cache-Control: no-cache'
   -H 'Connection: keep-alive'
   -H 'Content-Type: application/x-www-form-urlencoded'
-  -b 'ext_name=ojplmecpdpgccookcobabopnaifgidhf'
   -H 'DNT: 1'
   -H 'Pragma: no-cache'
   -H 'Sec-Fetch-Dest: document'
