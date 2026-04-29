@@ -135,7 +135,6 @@ function Download-Year {
             -H "Sec-Fetch-User: $($Headers['Sec-Fetch-User'])" `
             -H "Upgrade-Insecure-Requests: $($Headers['Upgrade-Insecure-Requests'])" `
             -H "User-Agent: $($Headers['User-Agent'])" `
-            -b $Cookie `
             --data-raw $Payload `
             $Url
 
